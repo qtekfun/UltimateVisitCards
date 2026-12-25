@@ -20,6 +20,13 @@ subprojects {
     }
 }
 
+// Hilt 2.61 aún no lee los metadatos de Kotlin 2.5.
+subprojects {
+    tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+        compilerOptions.languageVersion.set(org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_4)
+    }
+}
+
 // Tests con poca memoria: un fork, heap acotado y temporales en build/ (disco), nunca en /tmp.
 subprojects {
     tasks.withType<Test>().configureEach {
