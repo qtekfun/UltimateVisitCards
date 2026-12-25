@@ -7,7 +7,7 @@ Lo que hay en el repo y los pasos que faltan, que exigen las cuentas del autor y
 | Pieza | Dónde |
 |---|---|
 | Licencia GPL-3.0-or-later | `LICENSE`; también en «Acerca de» |
-| Política de privacidad (en/es) | `PRIVACY.md`. URL pública: `https://github.com/qtekfun/ultimatevisitcards/blob/main/PRIVACY.md` |
+| Política de privacidad (en/es) | `PRIVACY.md`. URL pública: `https://github.com/qtekfun/ultimatevisitcards/blob/master/PRIVACY.md` |
 | Changelog | `CHANGELOG.md` |
 | Textos de tienda en/es | `fastlane/metadata/android/{en-US,es-ES}/` (título, descripción corta ≤ 80, descripción larga, `changelogs/<versionCode>.txt`, icono 512 px) |
 | Capturas en/es (8 por idioma, Pixel 8, 1080×2400) | `fastlane/metadata/android/{en-US,es-ES}/images/phoneScreenshots/` |
